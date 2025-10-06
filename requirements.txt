@@ -7,3 +7,4 @@ protobuf
 Werkzeug
 gunicorn
 httpx
+flask_cors
